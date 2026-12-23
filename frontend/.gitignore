@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+dr_env/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+*.egg
+dist/
+build/
+
+# TensorFlow
+*.h5
+*.hdf5
+*.pb
+*.ckpt
+*.meta
+*.index
+*.data-*
+checkpoints/
+models/*.h5
+!models/.gitkeep
+
+# Data files
+data/
+*.jpg
+*.jpeg
+*.png
+*.tiff
+*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+logs/
+runs/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env.local
+frontend/.env.*.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.venv
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Model files (too large for GitHub)
+*.h5
+*.hdf5
+*.pb
+*.ckpt
+
+# Keep the models folder but ignore the large files
+models/*.h5
+!models/.gitkeep

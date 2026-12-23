@@ -1,0 +1,46 @@
+# Python virtual environments & caches
+dr_env/
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node.js / Frontend build artifacts
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+.vite/
+*.local
+
+# Datasets & user uploads (large binary files)
+train_images/
+test_images/
+backend/train_images/
+backend/test_images/
+backend/uploads/
+data/
+
+# Archives & temporary files
+*.zip
+*.log
+tmp.txt
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

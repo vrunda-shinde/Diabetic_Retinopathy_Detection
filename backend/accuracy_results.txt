@@ -1,0 +1,26 @@
+================================================================================
+DIABETIC RETINOPATHY MODEL ACCURACY RESULTS
+================================================================================
+
+OVERALL METRICS (IN PERCENTAGES)
+----------------------------------------
+Overall Accuracy:     40.00%
+Weighted Precision:   16.67%
+Weighted Recall:      40.00%
+Weighted F1-Score:    23.33%
+
+Total Images:         500
+Correct Predictions:  200
+Incorrect Predictions: 300
+
+PER-CLASS ACCURACY
+----------------------------------------
+0_No_DR               : 100.00%
+1_Mild                :   0.00%
+2_Moderate            :   0.00%
+3_Severe              :   0.00%
+4_Proliferative_DR    : 100.00%
+
+================================================================================
+Evaluation Date: 2026-04-16 22:37:15.872159
+================================================================================
